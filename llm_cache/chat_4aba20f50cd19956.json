@@ -1,0 +1,20 @@
+{
+  "pergunta": "Compare um Honda 2012 com 130 mil km, motor 1.5, por 8000 com um Toyota 2013 com 125 mil km, motor 1.5, por 8500. Sao parecidos?",
+  "chamadas": [
+    {
+      "ferramenta": "comparar_carros",
+      "argumentos": {
+        "ano_a": 2012,
+        "ano_b": 2013,
+        "km_a": 130000,
+        "km_b": 125000,
+        "motor_a": 1.5,
+        "motor_b": 1.5,
+        "preco_a": 8000,
+        "preco_b": 8500
+      },
+      "veredito_codigo": null
+    }
+  ],
+  "resposta": "Os dois veículos são **muito parecidos** (distância euclidiana ≈ 0,19). O principal diferencial é a idade, mas a diferença é mínima."
+}
