@@ -149,14 +149,14 @@ small{color:#6b7c8d}
   <div class="k">LLM via API (Groq)</div><h2>Como a LLM entra, e o que ela não faz</h2>
   <div class="cols" style="margin-top:14px">
     <div class="card"><p><b>1. Interpretação dos grupos</b></p><ul><li>Recebe só um resumo agregado: tamanhos, medianas, outliers, distâncias</li><li>Devolve JSON: nomes, leitura, hipóteses, limitações</li><li>Nunca vê a base nem linhas individuais</li></ul></div>
-    <div class="card"><p><b>2. Chat com tool calling</b></p><ul><li>Usuário pergunta em português; a LLM <b>escolhe a ferramenta</b></li><li>O código executa e devolve só números agregados</li><li>A LLM explica o retorno</li></ul></div>
+    <div class="card"><p><b>2. Chat: agente Google ADK</b></p><ul><li>Ferramentas são funções Python comuns; o ADK monta o schema, o laço e a memória da sessão</li><li>Usuário pergunta em português; o agente <b>escolhe a ferramenta</b></li><li>O código devolve só números agregados; o agente explica</li></ul></div>
   </div>
   <table style="margin-top:14px;font-size:15px"><tr><th>Ferramenta</th><th>O que o código devolve</th></tr>
-    <tr><td><code>consultar_carro</code></td><td>veredito, vizinhos, faixa esperada, percentis</td></tr>
+    <tr><td><code>avaliar_preco_carro</code></td><td>veredito, vizinhos, faixa esperada, percentis</td></tr>
     <tr><td><code>perfil_do_carro</code></td><td>perfil (cluster), distância ao centro, se é isolado (outlier)</td></tr>
     <tr><td><code>comparar_carros</code></td><td>distância Euclidiana entre dois carros vs. a distância típica da base</td></tr>
     <tr><td><code>resumo_grupos</code> · <code>resumo_outliers</code> · <code>estatisticas_modelo</code></td><td>agregados dos perfis, dos outliers e de um fabricante/modelo</td></tr></table>
-  <p style="color:#a9bccd;margin-top:12px;font-size:16px"><b>Salvaguardas:</b> a LLM nunca decide veredito nem outlier, só chama a função e explica · nenhuma ferramenta devolve linhas da base · temperatura 0,2 · respostas em cache · modelo openai/gpt-oss-120b (Groq)</p>
+  <p style="color:#a9bccd;margin-top:12px;font-size:16px"><b>Salvaguardas:</b> a LLM nunca decide veredito nem outlier, só chama a função e explica · nenhuma ferramenta devolve linhas da base · temperatura 0,2 · respostas em cache · interpretação: gpt-oss-120b · chat: qwen3.8-27b (Groq via LiteLLM)</p>
 </section>
 
 <section class="s sm">
