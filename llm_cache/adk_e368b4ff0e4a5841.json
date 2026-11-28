@@ -16,5 +16,5 @@
       "retorno_codigo": "muito diferentes"
     }
   ],
-  "resposta": "Os dois carros são **muito diferentes** (distância 5.73, bem acima do p90 da base, 4.24).\n\n- **Fiat 2005** (250 mil km, 1.0, US$ 1.500): perfil \"carros antigos e baratos\".\n- **BMW 2019** (20 mil km, 3.0, US$ 60.000): perfil \"preço médio alto, idade média\".\n\nO que mais os separa é o **preço** (3.75 desvios), seguido de km, idade e motor."
+  "resposta": "Os dois carros são **muito diferentes** (distância euclidiana 5.73, bem acima do p90 da base, 4.24).\n\n- **Fiat 2005** (250 mil km, 1.0, US$ 1.500): perfil \"carros antigos e baratos\".\n- **BMW 2019** (20 mil km, 3.0, US$ 60.000): perfil \"preço médio alto, idade média\".\n\nA maior diferença está no **preço** (3.75 desvios-padrão), seguida por km, motor e idade."
 }

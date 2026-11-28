@@ -1,0 +1,16 @@
+{
+  "pergunta": "Tenho ate 8000 dolares e quero um diesel com no maximo 10 anos. O que voce recomenda?",
+  "chamadas": [
+    {
+      "ferramenta": "buscar_carros",
+      "argumentos": {
+        "combustivel": "Diesel",
+        "idade_max": 10,
+        "limite": 5,
+        "preco_max": 8000
+      },
+      "retorno_codigo": null
+    }
+  ],
+  "resposta": "Não encontrei nenhum diesel com até 10 anos e até US$ 8.000 na base (1 carro suspeito foi excluído).\n\nQuer que eu relaxe algum filtro? Por exemplo:\n- aumentar o orçamento (ex.: US$ 10.000),\n- permitir mais idade (ex.: 15 anos), ou\n- aceitar outro combustível.\n\nMe diga qual ajuste prefere que eu refaço a busca."
+}

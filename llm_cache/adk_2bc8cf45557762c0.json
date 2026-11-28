@@ -16,5 +16,5 @@
       "retorno_codigo": "muito parecidos"
     }
   ],
-  "resposta": "Sim, são **muito parecidos** (distância 0.19, bem abaixo da mediana da base, 2.26).\n\n- **Preço:** diferença mínima (0.06 desvio-padrão)\n- **Idade:** 1 ano de diferença (0.18 dp) — é a variável que mais os separa\n- **KM:** praticamente iguais (0.04 dp)\n- **Motor:** idêntico (1.5)\n\nAmbos caem no mesmo perfil: **preço médio alto, idade média**."
+  "resposta": "Sim, são **muito parecidos** (distância 0.19, bem abaixo da mediana da base, 2.26).\n\n- **Preço:** diferença mínima (0.06 desvio-padrão)\n- **Idade:** 1 ano de diferença (0.18 dp) — é o que mais os separa\n- **KM:** praticamente iguais (0.04 dp)\n- **Motor:** idêntico (1.5)\n\nAmbos caem no mesmo perfil: \"preço médio alto, idade média\"."
 }
