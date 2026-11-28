@@ -1,0 +1,8 @@
+{
+  "explicacao": "O preço informado de $1500 está muito abaixo da mediana dos vizinhos ($17405.5), representando uma diferença de -91.4%. Além disso, o carro está no 4.3º percentil da base e no 6.7º percentil entre os vizinhos, indicando que poucos veículos similares são tão baratos. A faixa esperada para o modelo, entre $3054.31 e $39764.80, também está bem acima do preço anunciado, reforçando o veredito de \"muito barato\".",
+  "ressalvas": [
+    "A amostra inclui apenas 30 veículos próximos",
+    "O km rodado (90.000 km) pode influenciar o valor real",
+    "A análise considera apenas preço, não estado de conservação"
+  ]
+}

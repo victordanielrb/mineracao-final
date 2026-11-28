@@ -1,0 +1,7 @@
+{
+  "explicacao": "O preço informado de $21,000 está 35.6% abaixo da mediana dos veículos semelhantes ($32,615.5), mas ainda dentro da faixa esperada calculada entre $12,373.05 e $85,677.59. O percentil 66.6 na base indica que 66.6% dos carros são mais caros, enquanto entre os vizinhos o carro está no percentil 26.7, sugerindo que está mais barato que a maioria dos vizinhos.",
+  "ressalvas": [
+    "Base de comparação limitada a 30 veículos",
+    "Condições específicas do carro (estado, opcionais) não consideradas"
+  ]
+}

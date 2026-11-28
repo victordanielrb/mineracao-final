@@ -1,0 +1,8 @@
+{
+  "explicacao": "O carro 2020 com 15.000 km e motor 3.0 L está sendo vendido por US$45.000. Esse valor está 27,2 % abaixo da mediana dos 30 veículos vizinhos (US$61.855) e, embora seja mais barato que 70 % dos vizinhos (percentil 30), ainda se encontra dentro da faixa esperada de US$30.201 a US$112.440. O percentil na base geral (91,7) indica que o preço está bem abaixo da maioria dos veículos similares, tornando o veredito \"dentro do esperado\" coerente.",
+  "ressalvas": [
+    "A amostra inclui apenas 30 veículos vizinhos",
+    "Considera apenas veículos a diesel",
+    "A quilometragem do carro é significativamente baixa, o que pode influenciar o preço"
+  ]
+}

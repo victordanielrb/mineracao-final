@@ -1,0 +1,37 @@
+{
+  "grupos": [
+    {
+      "grupo": 0,
+      "nome": "Preço médio alto, idade média",
+      "leitura": "Este grupo tem preço mediano de US$ 18.973, idade mediana de 13 anos e quilometragem de 102.675 km. O motor médio é de 1,91 L, com 11,2% de carros turbo e predominância de gasolina (51%)."
+    },
+    {
+      "grupo": 1,
+      "nome": "Carros antigos e baratos",
+      "leitura": "Com preço mediano de US$ 8.467, idade de 24 anos e 180.008 km percorridos, este grupo apresenta motor médio de 2,07 L e 16,2% turbo, predominando gasolina (54%)."
+    },
+    {
+      "grupo": 2,
+      "nome": "Muito barato, motor maior, híbrido",
+      "leitura": "Preço muito baixo (US$ 1.725) e idade de 12 anos, quilometragem de 135.042 km. Motor médio de 2,41 L, quase nenhum turbo (0,2%) e forte presença de híbridos (23%)."
+    },
+    {
+      "grupo": 3,
+      "nome": "Carros premium, motor grande, turbo",
+      "leitura": "Preço elevado (US$ 26.657) com idade de 15 anos e 141.164 km. Motor grande de 3,8 L, 20,6% turbo e maioria a gasolina (67%)."
+    }
+  ],
+  "outliers": {
+    "leitura": "Os outliers apresentam preço médio de US$ 16.978, idade de 18,1 anos e 119.050 km, situando‑se entre os grupos de preço mais alto e mais baixo. O motor de 3,08 L indica veículos mais potentes que a maioria, mas com idade e uso moderados.",
+    "hipoteses": [
+      "hipotese: podem ser veículos de luxo usados com alta depreciação rápida",
+      "hipotese: podem conter erros de registro de quilometragem ou preço",
+      "hipotese: podem ser modelos esportivos ou com equipamentos especiais que elevam o motor e o preço"
+    ]
+  },
+  "limitacoes": [
+    "Não é possível identificar marcas ou modelos específicos",
+    "Não há informação sobre condições mecânicas ou histórico de manutenção",
+    "Não se pode inferir relações de causa‑efeito entre preço e outras variáveis"
+  ]
+}

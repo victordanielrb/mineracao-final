@@ -1,0 +1,20 @@
+{
+  "pergunta": "Compare um Fiat 2005 com 250 mil km, motor 1.0, por 1500 com uma BMW 2019 com 20 mil km, motor 3.0, por 60000.",
+  "chamadas": [
+    {
+      "ferramenta": "comparar_carros",
+      "argumentos": {
+        "ano_a": 2005,
+        "ano_b": 2019,
+        "km_a": 250000,
+        "km_b": 20000,
+        "motor_a": 1,
+        "motor_b": 3,
+        "preco_a": 1500,
+        "preco_b": 60000
+      },
+      "retorno_codigo": "muito diferentes"
+    }
+  ],
+  "resposta": "Os dois carros são **muito diferentes** (distância 5.73, bem acima do p90 da base, 4.24).\n\n- **Fiat 2005** (250 mil km, 1.0, US$ 1.500): perfil \"carros antigos e baratos\".\n- **BMW 2019** (20 mil km, 3.0, US$ 60.000): perfil \"preço médio alto, idade média\".\n\nO que mais os separa é o **preço** (3.75 desvios), seguido de km, idade e motor."
+}

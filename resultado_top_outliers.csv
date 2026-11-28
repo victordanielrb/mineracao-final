@@ -1,0 +1,31 @@
+fabricante,modelo,ano,combustivel,motor,km,preco,perfil,n_criterios
+HYUNDAI,Sonata,2014,LPG,20.0,333686.0,10036,"Carros premium, motor grande, turbo",3
+MERCEDES-BENZ,230 W153,1943,Petrol,2.2,69000.0,119172,Carros antigos e baratos,3
+FORD,Mustang,1965,Petrol,4.7,1142.0,64290,Carros antigos e baratos,3
+CHEVROLET,Impala,1973,Petrol,5.7,100000.0,15681,Carros antigos e baratos,3
+GAZ,24,1990,Petrol,6.3,2000.0,5331,"Carros premium, motor grande, turbo",3
+HYUNDAI,Sonata,2020,Petrol,2.0,98.0,61781,"Preço médio alto, idade média",3
+DODGE,Challenger,2016,Petrol,6.4,33238.0,627,"Muito barato, motor maior, híbrido",3
+MOSKVICH,2140,1978,Petrol,1.5,654675.0,1500,Carros antigos e baratos,3
+GAZ,3796,1984,Petrol,5.0,100000.0,4704,Carros antigos e baratos,3
+MERCEDES-BENZ,GLS 63 AMG,2014,Petrol,6.3,748742.0,1000,"Carros premium, motor grande, turbo",3
+BMW,X6,2011,Petrol,4.4,1000.0,28600,"Carros premium, motor grande, turbo",3
+JEEP,Wrangler,1993,Petrol,4.0,1000.0,20385,"Carros premium, motor grande, turbo",3
+LINCOLN,Navigator,2006,Petrol,5.4,6000.0,18189,"Carros premium, motor grande, turbo",3
+JEEP,Cherokee,1992,Petrol,4.0,4512.0,3136,Carros antigos e baratos,3
+MERCEDES-BENZ,S 430 4.3,1999,Petrol,5.0,10000.0,9408,"Carros premium, motor grande, turbo",3
+MERCEDES-BENZ,CLK 430,2005,Petrol,7.3,156470.0,7840,"Carros premium, motor grande, turbo",3
+LEXUS,NX 300,2020,Petrol,2.0,1792.0,549,"Muito barato, motor maior, híbrido",3
+FORD,F150,2019,Petrol,5.0,7224.0,10506,"Carros premium, motor grande, turbo",3
+BMW,M6 Gran cupe,2014,Petrol,0.4,100000.0,163077,"Preço médio alto, idade média",2
+MERCEDES-BENZ,Sprinter,2012,Diesel,3.2,1000.0,65858,"Preço médio alto, idade média",3
+GMC,Yukon,2019,Petrol,6.2,11325.0,35752,"Carros premium, motor grande, turbo",3
+CHEVROLET,1500,2019,Petrol,1.4,1232.0,4077,"Preço médio alto, idade média",3
+MERCEDES-BENZ,S 420,1986,Petrol,4.2,260000.0,10976,Carros antigos e baratos,3
+LEXUS,GX 470,2003,Petrol,4.7,230000.0,600,"Muito barato, motor maior, híbrido",3
+MAZDA,Demio,2003,Petrol,0.3,5000.0,6272,Carros antigos e baratos,3
+BUICK,Century,2019,Petrol,2.5,2642.0,941,"Muito barato, motor maior, híbrido",3
+MERCEDES-BENZ,S 350 Longia,2004,Petrol,3.5,555.0,4391,"Carros premium, motor grande, turbo",3
+SUZUKI,Samurai,1984,CNG,1.6,100000.0,10976,Carros antigos e baratos,3
+MERCEDES-BENZ,Sprinter,2010,Diesel,2.2,1111.0,2500,"Muito barato, motor maior, híbrido",3
+VAZ,2106,1984,Petrol,1.5,90000.0,2000,Carros antigos e baratos,3

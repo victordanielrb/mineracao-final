@@ -1,0 +1,8 @@
+{
+  "explicacao": "O preço informado de $70,000 está muito acima da mediana de $16,588.5 dos veículos semelhantes e também supera o limite superior da faixa esperada ($41,656.96). Isso coloca o carro no percentil 97.8 da base e no 100º entre os vizinhos, justificando o veredito \"muito caro\".",
+  "ressalvas": [
+    "Alta quilometragem (190,000 km)",
+    "Motor 1.6 L pode ter menor valorização",
+    "Número limitado de comparáveis (k=30)"
+  ]
+}
