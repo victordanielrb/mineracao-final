@@ -14,3 +14,14 @@ Notebook: `projeto_final.ipynb` (proposta: Entrega 1, DSM 6).
 A LLM só recebe resumos agregados; vereditos e números vêm do código.
 
 No Google Colab, use a aba Secrets (segredo GROQ_API_KEY). O chat da secao 7 e um agente do Google ADK (google-adk + litellm), instalado automaticamente pelo notebook.
+
+## Ambiente testado
+Python 3.12.13 (Jupyter local). Para reproduzir:
+
+    conda create -n mineracao312 python=3.12 -y
+    conda activate mineracao312
+    pip install -r requirements.txt
+    python -m ipykernel install --user --name mineracao312
+    jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=mineracao312 projeto_final.ipynb
+
+Com o llm_cache/ presente nao ha chamadas a API; sem ele, a primeira execucao leva alguns minutos por causa do limite de requisicoes do Groq.

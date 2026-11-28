@@ -1,5 +1,5 @@
 {
   "pergunta": "Tenho um carro 2010 por 5000. Esta barato?",
   "chamadas": [],
-  "resposta": "Para avaliar o preço, preciso de mais informações sobre o carro. Você pode me dizer:\n\n- **Quilometragem (km)**\n- **Volume do motor (em litros)**\n- **Combustível** (CNG, Diesel, Hybrid, LPG, Petrol ou Plug-in Hybrid)\n\nCom esses dados, consigo verificar se os US$ 5.000 estão muito baratos, dentro do esperado ou muito caro."
+  "resposta": "Para avaliar o preço, preciso de mais informações:\n\n- **Quilometragem (km)**\n- **Volume do motor (em litros)**\n- **Combustível** (CNG, Diesel, Hybrid, LPG, Petrol ou Plug-in Hybrid)\n\nPode me passar esses dados?"
 }

@@ -1,5 +1,17 @@
 {
   "pergunta": "E um 1.6 a gasolina com 150 mil km.",
-  "chamadas": [],
-  "resposta": "**Veredito: muito barato.** 🚗💰\n\nSeu carro 2010, 1.6 a gasolina, 150 mil km, por **US$ 5.000** está **63% abaixo** da mediana dos carros parecidos na base (US$ 13.623).\n\n- Faixa esperada para carros semelhantes: **US$ 9.110 a US$ 20.555**\n- Seu preço está no **percentil 0** entre os vizinhos mais próximos — ou seja, é o mais barato do grupo.\n\n**Resumindo:** o preço está muito abaixo do que o mercado cobra por carros com essas características. Pode ser uma ótima oportunidade, mas vale conferir se não há algum problema oculto (manutenção pendente, avarias, etc.) antes de fechar negócio."
+  "chamadas": [
+    {
+      "ferramenta": "avaliar_preco_carro",
+      "argumentos": {
+        "ano": 2010,
+        "combustivel": "Petrol",
+        "km": 150000,
+        "motor": 1.6,
+        "preco": 5000
+      },
+      "retorno_codigo": "muito barato"
+    }
+  ],
+  "resposta": "Seu carro está **muito barato**! 🚗\n\n- **Preço informado:** US$ 5.000\n- **Faixa esperada para carros parecidos:** US$ 9.110 – US$ 20.555\n- **Mediana dos vizinhos:** US$ 13.624\n- **Diferença vs. mediana:** -63,3%\n\nOu seja, está bem abaixo do que se espera para um 2010, 1.6 a gasolina com 150 mil km. Vale conferir se não há algum detalhe oculto (manutenção, avarias, documentação) antes de fechar negócio."
 }
