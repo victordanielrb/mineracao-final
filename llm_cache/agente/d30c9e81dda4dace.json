@@ -1,0 +1,17 @@
+{
+  "pergunta": "Quanto custa em media um Honda Fit na base?",
+  "rastro": [
+    {
+      "agente_chamou": "estatisticas_modelo",
+      "argumentos": {
+        "fabricante": "HONDA",
+        "modelo": "FIT"
+      }
+    },
+    {
+      "codigo_devolveu": "estatisticas_modelo",
+      "resumo": "(dados agregados)"
+    }
+  ],
+  "resposta": "Na base, o **Honda Fit** tem **113 anúncios** e o **preço mediano é de US$ 11.917**.\n\nPara referência:\n- **Faixa interquartil (Q1–Q3):** US$ 8.467 a US$ 16.750\n- **Idade mediana:** 13 anos\n- **KM mediano:** 113.000 km\n\nSe quiser, posso buscar exemplos de anúncios ou avaliar o preço de um Fit específico."
+}

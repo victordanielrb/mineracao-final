@@ -1,0 +1,23 @@
+{
+  "pergunta": "Tenho um Hyundai Sonata 2006, 100 mil km, motor 2.4, gasolina, por 7000 dolares. Me indique dois carros semelhantes a ele.",
+  "rastro": [
+    {
+      "agente_chamou": "carros_semelhantes",
+      "argumentos": {
+        "ano": 2006,
+        "combustivel": "Petrol",
+        "km": 100000,
+        "limite": 2,
+        "motor": 2.4,
+        "preco": 7000
+      }
+    },
+    {
+      "codigo_devolveu": "carros_semelhantes",
+      "resumo": {
+        "nivel_de_semelhanca_codigo": "muito parecido"
+      }
+    }
+  ],
+  "resposta": "Aqui estão os dois carros mais parecidos com o seu Hyundai Sonata 2006 (100 mil km, 2.4, gasolina, US$ 7.000):\n\n1. **Nissan Teana 2007** — gasolina, 131.000 km, motor 2.3, US$ 7.997 (muito parecido)\n2. **Volkswagen Jetta 2008** — gasolina, 122.400 km, motor 2.5, US$ 10.036\n\nA busca considerou idade, km, motor e preço, filtrando por gasolina."
+}

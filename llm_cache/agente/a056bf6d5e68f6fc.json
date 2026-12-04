@@ -1,0 +1,20 @@
+{
+  "pergunta": "Queria um carro barato mas que tenha uma boa potencia. Qual tem o melhor custo-beneficio?",
+  "rastro": [
+    {
+      "agente_chamou": "buscar_carros",
+      "argumentos": {
+        "limite": 5,
+        "motor_min": 2,
+        "preco_max": 15000
+      }
+    },
+    {
+      "codigo_devolveu": "buscar_carros",
+      "resumo": {
+        "n_candidatos": 624
+      }
+    }
+  ],
+  "resposta": "Filtros que assumi: **preço máximo US$ 15.000** (para \"barato\") e **motor mínimo 2.0 L** (para \"boa potência\"). A ferramenta ordena por **custo-benefício = motor (L, ×1,2 se turbo) ÷ preço em US$ mil**, excluindo anúncios suspeitos (muito baratos ou >50% abaixo do mediano dos similares).\n\n**Melhor custo-benefício:**\n1. **GAZ 24 (1990)** — 6.3 L, 2.000 km, US$ 5.331 → 1,18 L/US$ mil\n\n**Demais opções:**\n2. Chevrolet Impala 2015 — 3.6 L, 159.094 km, US$ 4.234\n3. Mercedes-Benz S 350 Longia 2004 — 3.5 L, 555 km, US$ 4.391\n4. Mercedes-Benz ML 350 2013 — 3.5 L, 192.533 km, US$ 5.175\n5. BMW 520 1988 — 2.0 L, 222.222 km, US$ 3.000\n\n⚠️ Atenção: o GAZ 24 está ~47% abaixo do preço mediano de similares, o que pode indicar anúncio suspeito (manutenção, procedência, etc.). Se quiser, posso avaliar o preço dele ou buscar com filtros diferentes (ex.: ano mínimo, combustível específico)."
+}

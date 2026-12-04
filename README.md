@@ -14,6 +14,7 @@ Notebook: `projeto_final.ipynb` (proposta: Entrega 1, DSM 6).
 A LLM só recebe resumos agregados; vereditos e números vêm do código.
 
 No Google Colab, use a aba Secrets (segredo GROQ_API_KEY). O chat da secao 7 e um agente do Google ADK (google-adk + litellm), instalado automaticamente pelo notebook.
+O agente escolhe sozinho entre 8 ferramentas (veredito de preco, perfil, comparacao, resumos, estatisticas por modelo, `buscar_carros` por custo-beneficio e `carros_semelhantes`, recuperacao por similaridade). Com `GROQ_API_KEY` ele roda ao vivo; sem chave, o notebook mostra as gravacoes em `llm_cache/agente/`. Para conversar, defina `CONVERSAR = True` na ultima celula da secao 7.
 
 ## Ambiente testado
 Python 3.12.13 (Jupyter local). Para reproduzir:

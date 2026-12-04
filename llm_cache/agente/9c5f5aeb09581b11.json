@@ -1,0 +1,22 @@
+{
+  "pergunta": "Um Toyota 2014 a gasolina, motor 2.0, com 120 mil km, esta sendo vendido por 9000 dolares. Esta caro?",
+  "rastro": [
+    {
+      "agente_chamou": "avaliar_preco_carro",
+      "argumentos": {
+        "ano": 2014,
+        "combustivel": "Petrol",
+        "km": 120000,
+        "motor": 2,
+        "preco": 9000
+      }
+    },
+    {
+      "codigo_devolveu": "avaliar_preco_carro",
+      "resumo": {
+        "veredito_codigo": "dentro do esperado"
+      }
+    }
+  ],
+  "resposta": "Não, não está caro. O veredito da base é **dentro do esperado**.\n\nDetalhes:\n- Preço informado: US$ 9.000\n- Mediana dos vizinhos parecidos: US$ 18.344 (o seu está ~51% abaixo)\n- Faixa esperada: US$ 6.213 a US$ 46.400\n- Percentil entre os vizinhos: ~23% (barato, mas dentro da faixa normal)\n\nOu seja, é um preço baixo, porém plausível para um Toyota 2014, 2.0 a gasolina com 120 mil km."
+}

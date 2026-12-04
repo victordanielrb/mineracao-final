@@ -1,0 +1,14 @@
+{
+  "pergunta": "O que diferencia os outliers do resto do mercado?",
+  "rastro": [
+    {
+      "agente_chamou": "resumo_outliers",
+      "argumentos": {}
+    },
+    {
+      "codigo_devolveu": "resumo_outliers",
+      "resumo": "(dados agregados)"
+    }
+  ],
+  "resposta": "Os **outliers** (354 carros) se diferenciam do restante da base principalmente em:\n\n- **Preço**: mais baratos — média de **US$ 16.978** vs. **US$ 20.499** dos demais.\n- **Idade**: mais velhos — **18,1 anos** vs. **14,9 anos**.\n- **Quilometragem**: menos rodados — **119.050 km** vs. **139.221 km**.\n- **Motor**: bem maiores — **3,08 L** vs. **2,14 L**.\n\nResumindo: os outliers tendem a ser carros **mais antigos, com motor grande, menor km e preço abaixo da média** do mercado."
+}

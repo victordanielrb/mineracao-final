@@ -1,0 +1,20 @@
+{
+  "pergunta": "Queria um carro barato mas que tenha uma boa potencia. Qual tem o melhor custo-beneficio?",
+  "rastro": [
+    {
+      "agente_chamou": "buscar_carros",
+      "argumentos": {
+        "limite": 5,
+        "motor_min": 2,
+        "preco_max": 15000
+      }
+    },
+    {
+      "codigo_devolveu": "buscar_carros",
+      "resumo": {
+        "n_candidatos": 624
+      }
+    }
+  ],
+  "resposta": "Com base na busca, o carro com o **melhor custo-benefício** é:\n\n**GAZ 24 (1990)** — US$ 5.331\n- Motor 6.3L, gasolina, 2.000 km\n- Potência por mil US$: **1.18** (o mais alto da lista)\n- Preço ~47% abaixo do mediano de similares\n\n**Outras opções:**\n2. **CHEVROLET Impala 2015** — US$ 4.234, 3.6L, 159 mil km (0.85)\n3. **MERCEDES-BENZ S 350 Longia 2004** — US$ 4.391, 3.5L, 555 km (0.80)\n4. **MERCEDES-BENZ ML 350 2013** — US$ 5.175, 3.5L, 192 mil km (0.68)\n5. **BMW 520 1988** — US$ 3.000, 2.0L, 222 mil km (0.67)\n\n**Filtros que assumi:**\n- \"Barato\" → preço máximo de US$ 15.000\n- \"Boa potência\" → motor mínimo de 2.0L\n- Combustível, fabricante e km: sem restrição\n\n**Critério de custo-benefício:** a ferramenta calcula `potência_proxy (motor em L, ×1,2 se turbo) / preço em US$ mil` e ordena do maior para o menor. Anúncios muito baratos ou mais de 50% abaixo do mediano de similares são excluídos como suspeitos (518 foram removidos).\n\n⚠️ **Atenção:** o GAZ 24 é um carro antigo e pouco conhecido no mercado brasileiro — vale verificar disponibilidade de peças e documentação antes de fechar negócio. Quer que eu avalie o preço de algum desses ou busque com outros filtros (ex.: ano mais recente, km menor)?"
+}

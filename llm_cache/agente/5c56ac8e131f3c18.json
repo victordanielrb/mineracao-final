@@ -1,0 +1,14 @@
+{
+  "pergunta": "Quais sao os perfis de carros que voce encontrou e qual deles e mais barato?",
+  "rastro": [
+    {
+      "agente_chamou": "resumo_grupos",
+      "argumentos": {}
+    },
+    {
+      "codigo_devolveu": "resumo_grupos",
+      "resumo": "(dados agregados)"
+    }
+  ],
+  "resposta": "A base tem 4 perfis (grupos) de carros:\n\n- **Grupo 0** – 2.659 carros | preço mediano **US$ 18.973** | idade 13 anos | 102.675 km | motor 1,91 L | 11,2% turbo\n- **Grupo 1** – 875 carros | preço mediano **US$ 8.467** | idade 24 anos | 180.008 km | motor 2,07 L | 16,2% turbo\n- **Grupo 2** – 421 carros | preço mediano **US$ 1.725** | idade 12 anos | 135.042 km | motor 2,41 L | 0,2% turbo\n- **Grupo 3** – 534 carros | preço mediano **US$ 26.657** | idade 15 anos | 141.164 km | motor 3,8 L | 20,6% turbo\n\n**O mais barato é o Grupo 2**, com preço mediano de **US$ 1.725** — carros mais antigos, com motor maior (2,41 L) e quase nenhum turbo."
+}
